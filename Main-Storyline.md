@@ -2,7 +2,7 @@
 
 ### 1 - Froggy's Home/City
 
-_"Tutorial level."_
+> _"First level."_
 
  Froggy finds out his timbs got jacked. Assumes (Gutzy's Level) has stolen it.
 
@@ -25,6 +25,28 @@ _"Tutorial level."_
 * Player learns how to move, attack, jump, and use abilities.
 
 ### 2 - Forest
+
+_"Tutorial level."_
+
+ Froggy finds out his timbs got jacked. Assumes (Gutzy's Level) has stolen it.
+
+**Story Milestones:**
+
+* Timbs Stolen.
+
+* Froggy questions the city.
+
+* Froggy meets (Name of Fly).
+
+* Assumes they're at (Gutzy's Level).
+
+* First look at Bebop.
+
+**Gameplay Milestones:**
+
+* Tutorial level.
+
+* Player learns how to move, attack, jump, and use abilities.
 
 ### 3 - N/A
 
