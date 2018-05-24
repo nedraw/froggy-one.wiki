@@ -40,11 +40,59 @@ Froggy heads into the forest to get directions to (Gutzy's Level).
 
 ### 3 - N/A
 
+_"Level leading to (Gutzy's Level)."_
+
+N/A
+
+**Story Milestones:**
+
+* N/A
+
+**Gameplay Milestones:**
+
+* N/A
+
 ### 4 - N/A
+
+_"Gutzy's level."_
+
+Richie tells Froggy to go look in another island and Froggy steals his tommy gun.
+
+**Story Milestones:**
+
+* N/A
+
+**Gameplay Milestones:**
+
+* Froggy get's a new gun.
 
 ### 5 - Sea Port Level
 
+_"Leaving the original island."_
+
+The homie Bebop's got the hook up for a boat. What a cool guy, right?
+
+**Story Milestones:**
+
+* N/A
+
+**Gameplay Milestones:**
+
+* N/A
+
 ### 6 - Ocean/Storm Level
+
+_"End of the first half."_
+
+On the way to (Island Name) a storm hits the ship and crash-lands at Hardcore Island.
+
+**Story Milestones:**
+
+* N/A
+
+**Gameplay Milestones:**
+
+* N/A
 
 ## Second Half
 
