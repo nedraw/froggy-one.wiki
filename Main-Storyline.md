@@ -1,9 +1,24 @@
-# Main Storyline
+*GM = Gaming Milestones
+*SM = Story Milestones
 
 ## First Half
 
 ### 1 - Froggy's Home/City
+
 _"Tutorial level."_
+
+Froggy finds out his timbs got jacked. Assumes (Gutzy's Level) has stolen it.
+
+SM:
+-Timbs Stolen.
+-Froggy questions the city.
+-Froggy meets (Name of Fly).
+-Assumes they're at (Gutzy's Level).
+-First look at Bebop.
+
+GM:
+-Tutorial level.
+-Player learns how to move, attack, jump, and use abilities.
 
 2 - Forest
 
@@ -15,7 +30,7 @@ _"Tutorial level."_
 
 6 - Ocean/Storm Level
 
-### Second Half
+## Second Half
 
 7 - Neon City
 
