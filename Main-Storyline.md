@@ -8,11 +8,11 @@ _"Tutorial level."_
 
 Story Milestones:
 
- -Timbs Stolen.
+* Timbs Stolen.
 
- -Froggy questions the city.
+* Froggy questions the city.
 
- -Froggy meets (Name of Fly).
+* Froggy meets (Name of Fly).
 
  -Assumes they're at (Gutzy's Level).
 
