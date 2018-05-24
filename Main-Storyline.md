@@ -1,8 +1,9 @@
 # Main Storyline
 
-### First Half
+## First Half
 
-1 - Froggy's Home/City
+### 1 - Froggy's Home/City
+_"Tutorial level."_
 
 2 - Forest
 
