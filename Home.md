@@ -2,6 +2,6 @@
 
 ## Story Stuff
 
-[- Storyline](https://github.com/nedraw/froggy-one/wiki/Storyline)
+[- Storyline](https://github.com/nedraw/froggy-one/wiki/Main-Storyline)
 
 [- Characters]()
