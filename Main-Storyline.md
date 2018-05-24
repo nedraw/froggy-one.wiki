@@ -14,15 +14,15 @@ _"Tutorial level."_
 
 * Froggy meets (Name of Fly).
 
- -Assumes they're at (Gutzy's Level).
+* Assumes they're at (Gutzy's Level).
 
- -First look at Bebop.
+* First look at Bebop.
 
-Gameplay Milestones:
+**Gameplay Milestones:**
 
- -Tutorial level.
+* Tutorial level.
 
- -Player learns how to move, attack, jump, and use abilities.
+* Player learns how to move, attack, jump, and use abilities.
 
 ### 2 - Forest
 
