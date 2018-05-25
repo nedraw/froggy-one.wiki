@@ -1,8 +1,10 @@
-## First Half
+# **First Half**
 
-### 1 - Froggy's Home/City
+## 1 - Froggy's Home/City
 
-_"Tutorial level."_
+> _"Tutorial level."_
+
+**Description:**
 
 Froggy finds out his timbs got jacked. Assumes (Gutzy's Level) has stolen it.
 
@@ -24,9 +26,11 @@ Froggy finds out his timbs got jacked. Assumes (Gutzy's Level) has stolen it.
 
 * Player learns how to move, attack, jump, and use abilities.
 
-### 2 - Forest
+## 2 - Forest
 
-_"First level."_
+> _"First level."_
+
+**Description:**
 
 Froggy heads into the forest to get directions to (Gutzy's Level).
 
@@ -38,9 +42,11 @@ Froggy heads into the forest to get directions to (Gutzy's Level).
 
 * N/A
 
-### 3 - N/A
+## 3 - N/A
 
-_"Level leading to (Gutzy's Level)."_
+> _"Level leading to (Gutzy's Level)."_
+
+**Description:**
 
 N/A
 
@@ -52,9 +58,11 @@ N/A
 
 * N/A
 
-### 4 - N/A
+## 4 - N/A
 
-_"Gutzy's level."_
+> _"Gutzy's level."_
+
+**Description:**
 
 Richie tells Froggy to go look in another island and Froggy steals his tommy gun.
 
@@ -66,9 +74,11 @@ Richie tells Froggy to go look in another island and Froggy steals his tommy gun
 
 * Froggy get's a new gun.
 
-### 5 - Sea Port Level
+## 5 - Sea Port Level
 
-_"Leaving the original island."_
+> _"Leaving the original island."_
+
+**Description:**
 
 The homie Bebop's got the hook up for a boat. What a cool guy, right?
 
@@ -80,9 +90,11 @@ The homie Bebop's got the hook up for a boat. What a cool guy, right?
 
 * N/A
 
-### 6 - Ocean/Storm Level
+## 6 - Ocean/Storm Level
 
-_"End of the first half."_
+> _"End of the first half."_
+
+**Description:**
 
 On the way to (Island Name) a storm hits the ship and crash-lands at Hardcore Island.
 
@@ -94,20 +106,20 @@ On the way to (Island Name) a storm hits the ship and crash-lands at Hardcore Is
 
 * N/A
 
-## Second Half
+# **Second Half**
 
-### 7 - Neon City
+## 7 - Neon City
 
-### 8 - Eerie Thicket
+## 8 - Eerie Thicket
 
-### 9 - Blank Verge
+## 9 - Blank Verge
 
-### 10 - N/A
+## 10 - N/A
 
-### 11 - Subway Eden
+## 11 - Subway Eden
 
-### 12 - Idyll Cave
+## 12 - Idyll Cave
 
-## End of Game
+# **End of Game**
 
-### 13 - Froggy's House
+## 13 - Froggy's House
